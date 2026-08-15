@@ -1,0 +1,3 @@
+function toggleMenu(){document.querySelector('.nav nav').classList.toggle('open')}
+document.addEventListener('click',function(e){if(e.target.matches('.nav nav a'))document.querySelector('.nav nav').classList.remove('open')})
+function sendRfQ(form,lang){var d=new FormData(form),lines=['Name: '+(d.get('name')||''),'Company: '+(d.get('company')||''),'Email: '+(d.get('email')||''),'Country: '+(d.get('country')||''),'Material: '+(d.get('material')||''),'Quantity: '+(d.get('quantity')||''),'','Requirement:',d.get('message')||''];location.href='mailto:syshwf88319856@126.com?subject='+encodeURIComponent('Website RFQ — '+(d.get('company')||d.get('name')||'New inquiry'))+'&body='+encodeURIComponent(lines.join('\n'));return false}
